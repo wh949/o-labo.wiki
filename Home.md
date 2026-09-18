@@ -1,1 +1,1 @@
-Welcome to the o-labo wiki!
+# O-LABO Wikiへようこそ！！
